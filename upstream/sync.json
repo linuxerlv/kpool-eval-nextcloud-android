@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "nextcloud/android",
+  "fork_repository": "linuxerlv/kpool-eval-nextcloud-android",
+  "started_at": "2026-12-03T13:08:37.166782+00:00",
+  "cutoff": "2026-11-03T13:08:37.166782+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 1613
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 201
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 487
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "master",
+  "upstream_head": "7a7d5eb7f515771a309330045b86c56d485b4e63",
+  "issues": 1447,
+  "pull_requests": 367,
+  "cursor": "2026-12-03T13:08:37.166782+00:00",
+  "finished_at": "2026-12-03T13:09:55.352760+00:00"
+}

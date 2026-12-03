@@ -1,0 +1,37 @@
+{
+  "repository": "nextcloud/android",
+  "items": [
+    {
+      "number": 17802,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 18165,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 12419,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 18181,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 18199,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 18198,
+      "kind": "pull_requests",
+      "complete": true
+    }
+  ],
+  "errors": [],
+  "all_conversations_complete": false
+}
